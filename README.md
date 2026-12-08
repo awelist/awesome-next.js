@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [T3 Stack](https://github.com/t3-oss/create-t3-app) – TypeScript-first full-stack starter (Next.js + tRPC + Prisma + Tailwind).
 - [Next.js Starter Kit (Supabase)](https://github.com/supabase/supabase/tree/master/examples/nextjs) – Full-stack starter with Supabase backend.
 - [Next Boilerplate](https://github.com/pankod/next-boilerplate) – Production-ready boilerplate.
+- [DocsKit Free](https://github.com/thekitbase/docskit-free) – MIT-licensed Next.js documentation template with MDX, sidebar and table of contents, and dark mode.
 
 ## UI Libraries & Components
 
