@@ -62,6 +62,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Hono](https://github.com/honojs/hono) – Ultra-fast web framework usable inside Next.js routes.
 - [NestJS + Next.js](https://github.com/nestjs/nest) – Typical pair for enterprise full-stack apps.
 - [OpenAPI TypeScript Codegen](https://github.com/ferdikoomen/openapi-typescript-codegen) – Generate client/server types for API routes.
+- [WebDecoy for Next.js](https://github.com/WebDecoy/node/tree/main/packages/nextjs) - Bot-detection middleware with tripwires and rate limits. Starts in monitor mode.
 - [Zod](https://github.com/colinhacks/zod) – Schema validation used extensively with Next.js.
 
 ## State Management
