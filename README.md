@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1106652647.svg)](https://doi.org/10.5281/zenodo.19680514)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1106652647.svg)](https://doi.org/10.5281/zenodo.19680514)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of frameworks, libraries, templates, tools, starters, components, and resources for building applications with **Next.js** — including App Router, server components, API routes, full-stack patterns, deployment, performance optimization, and DX tooling.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -110,11 +110,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- [Awesome React](https://github.com/brandonhimpfen/awesome-react)
-- [Awesome Tailwind CSS](https://github.com/brandonhimpfen/awesome-tailwindcss)
-- [Awesome TypeScript](https://github.com/brandonhimpfen/awesome-typescript)
-- [Awesome Serverless](https://github.com/brandonhimpfen/awesome-serverless)
-- [Awesome Web Performance](https://github.com/brandonhimpfen/awesome-web-performance)
+- [Awesome React](https://github.com/awelist/awesome-react)
+- [Awesome Tailwind CSS](https://github.com/awelist/awesome-tailwindcss)
+- [Awesome TypeScript](https://github.com/awelist/awesome-typescript)
+- [Awesome Serverless](https://github.com/awelist/awesome-serverless)
+- [Awesome Web Performance](https://github.com/awelist/awesome-web-performance)
 
 ## Contribute
 
